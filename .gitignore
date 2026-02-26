@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+# Environments
+.env
+.venv
+env/
+venv/
+# Data and Results
+data/
+results/
+*.csv
+*.html
+# IDE
+.vscode/
+.idea/
